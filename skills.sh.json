@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "AgencyDesk Skills — Auto Dealer Back Office (free sample)",
+      "description": "Clerical auto dealer skill from AgencyDesk Skills by L&M Consulting. Drafts only; requires qualified review.",
+      "skills": [
+        "deal-jacket-completeness-checker"
+      ]
+    }
+  ]
+}
